@@ -4,7 +4,7 @@ English · [Русский](README.ru.md)
 
 An Android app (8.0+) that forwards SMS, calls, messenger notifications and emails to **your own** Telegram bot. Free, open source, MIT license.
 
-**Setup guide:** [English](docs/guide.en.md) · [Deutsch](docs/guide.de.md) · [Español](docs/guide.es.md) · [Italiano](docs/guide.it.md) · [Polski](docs/guide.pl.md) · [Русский](docs/guide.ru.md) · [中文](docs/guide.zh.md) · [한국어](docs/guide.ko.md)
+**Setup guide:** [English](https://get-108.github.io/SMS2bot/#en) · [Deutsch](https://get-108.github.io/SMS2bot/#de) · [Español](https://get-108.github.io/SMS2bot/#es) · [Italiano](https://get-108.github.io/SMS2bot/#it) · [Polski](https://get-108.github.io/SMS2bot/#pl) · [Русский](https://get-108.github.io/SMS2bot/#ru) · [中文](https://get-108.github.io/SMS2bot/#zh) · [한국어](https://get-108.github.io/SMS2bot/#ko)
 
 <img src="docs/img/en-home.webp" alt="Home screen" width="230"> <img src="docs/img/en-launch.webp" alt="Choosing features" width="230"> <img src="docs/img/en-apps.webp" alt="Choosing apps" width="230">
 

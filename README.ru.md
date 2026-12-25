@@ -4,7 +4,7 @@
 
 Приложение для Android 8 и новее. Пересылает SMS, звонки, сообщения мессенджеров и письма в ваш Telegram-бот. Бесплатно, с открытым кодом, лицензия MIT.
 
-**[Скачать APK](https://github.com/Get-108/SMS2bot/releases/latest)** · **[Инструкция по настройке](docs/guide.ru.md)**
+**[Скачать APK](https://github.com/Get-108/SMS2bot/releases/latest)** · **[Инструкция по настройке](https://get-108.github.io/SMS2bot/#ru)**
 
 ## Как устроено
 
