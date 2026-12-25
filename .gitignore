@@ -1,0 +1,9 @@
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+# Ключ подписи нельзя публиковать
+*.jks
+keystore.properties
+.kotlin/
