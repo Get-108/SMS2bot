@@ -39,4 +39,4 @@ UI texts live in `tools/strings.tsv` and the guide in `tools/guide.tsv`; `tools/
 
 ## License
 
-[MIT](LICENSE). The Onest font is licensed under the [SIL Open Font License 1.1](licenses/Onest-OFL.txt). SMS2bot is not affiliated with Telegram or the other services mentioned.
+Author: [Get108](https://github.com/Get-108). License: [MIT](LICENSE). The Onest font is licensed under the [SIL Open Font License 1.1](licenses/Onest-OFL.txt). SMS2bot is not affiliated with Telegram or the other services mentioned.

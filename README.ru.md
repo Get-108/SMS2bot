@@ -65,6 +65,10 @@ APK без ключа подписи получится неподписанны
         access_log off;  # в адресе запроса есть токен
     }
 
+## Автор и лицензия
+
+Автор: [Get108](https://github.com/Get-108). Лицензия: [MIT](LICENSE).
+
 ## Шрифт
 
 Onest, лицензия SIL Open Font License 1.1: `licenses/Onest-OFL.txt`.
